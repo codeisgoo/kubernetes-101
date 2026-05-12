@@ -1,0 +1,22 @@
+provider "aws" {{
+    region ="us-east-1"
+}}
+
+resource "" ""{
+    ami
+    key_na,
+}
+
+module ""{
+    soruce= 
+
+}
+
+
+--
+ - name
+   host
+   became
+    tasks:
+        - name: 
+          

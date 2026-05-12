@@ -1,0 +1,17 @@
+kind: Job
+apiVersion: batch/v1
+metadata:
+  name:  tes-jb
+  namespace: nginx
+spec:
+  completions: 5
+  parallelism: 2
+  template:
+    metadata:
+      name:  test-job-demo
+    spec:
+      containers:
+      - name:  batch-container
+        image:  busybox:latest
+        command: ["sh", "-c", "echo Hello World && sleep 10"]
+      restartPolicy: Never
